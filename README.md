@@ -7,7 +7,7 @@ TraWell is a bus travel booking application with an Angular frontend and an ASP.
 ```text
 TraWell/
 |-- API/
-|   |-- TraWellApiSolution.sln
+|   |-- TraWellApiSolution.sln \
 |   `-- TraWellApiProject/
 |       |-- Controllers/
 |       |-- Models/
